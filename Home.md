@@ -10,4 +10,4 @@ The name's acronym R.R also references to a concept that the originators hold de
 
 ## Why
 
-The main vision for RikaRelief is that eventually it will be a center of solace for people's troubles and needs. That's a rather tall order and we agree; but it is not impossible.
+The main vision for RikaRelief is that eventually it will be a center of solace for people's troubles and needs. To be your friend when you are in need.
