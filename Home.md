@@ -8,6 +8,8 @@ also the platform.
 
 The name's acronym R.R also references to a concept that the originators hold dear. This is the idea of Relevance Realization. It is a rather fascinating idea and well worth you time to investigate. [Here](https://www.meaningcrisis.co/ep-28-awakening-from-the-meaning-crisis-convergence-to-relevance-realization/) is a good point to start.
 
+In a way one of RikaRelief's goal is to find the problems which are most relevant to people and provide a way for peers to contribute resources to help solve them. For starting we'll focus on areas of crisis such as disaster relief then we'll move to more nuanced problems.
+
 ## Why
 
 The main vision for RikaRelief is that eventually it will be a center of solace for people's troubles and needs. To be your friend when you are in need.
