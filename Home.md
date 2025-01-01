@@ -1,6 +1,6 @@
 # Welcome to the RikaResource wiki!
 
-## RikaRelief
+## RikaResource
 
 The name comes from an amalgamation of two words; Rika which is a Swahili word that refers to people in an age-group. It roughly translates to 
 peer and that's the intuition we are going for. The other word is Relief; which is an English word that means in some contexts, including this one, something that alleviates pain, distress and pain. This is the sense of the word we were going for in the name of our organization and 
