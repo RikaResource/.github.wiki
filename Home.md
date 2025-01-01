@@ -1,4 +1,4 @@
-# Welcome to the RikaRelief wiki!
+# Welcome to the RikaResource wiki!
 
 ## RikaRelief
 
